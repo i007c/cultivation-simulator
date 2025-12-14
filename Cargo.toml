@@ -1,0 +1,11 @@
+[package]
+name = "cultivation-simulator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+log = "0.4"
+rand = "0.9"
+egui = { version = "0.33", features = ["persistence", "color-hex"] }
+eframe = { version = "0.33", features = ["persistence"] }
+egui_extras = { version = "0.33", features = ["all_loaders"] }
